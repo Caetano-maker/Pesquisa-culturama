@@ -13,10 +13,10 @@
     </header>
     <section>
         <form action="" method="get">
-            <fieldset>
-               
+            <!--<fieldset>
+
                 <legend>Dados pessoais</legend>
-                <!-- Dados pessoais -->
+                Dados pessoais
                 <label for="userName">Nome</label>
                 <input type="text" name="userName" required>
                 <br>
@@ -42,7 +42,75 @@
 
                 <button type="submit">Enviar</button>
 
+            </fieldset> -->
+
+            <fieldset>
+                <legend>Perfil</legend>
+
+                <p>Gênero:</p>
+                <input type="radio" name="userGender" value="Feminino">
+                <label for="userGender">Feminino</label>
+
+                <input type="radio" name="userGender" value="Masculino">
+                <label for="userGender">Masculino</label>
+
+                <input type="radio" name="userGender" value="notInformed>
+                <label for=" userGender">Prefiro não informar </label>
+
+                <br>
+                <br>
+
+                <label for="maritalStatus">Estado civil: </label>
+                <select name="maritalStatus" id="">
+                    <option value="Casado">Casado</option>
+                    <option value="Solteiro">Solteiro</option>
+                    <option value="Divorciado">Divorciado</option>
+                    <option value="União estável">União estável</option>
+
+
+                </select>
+
+                <label for="userState">Estado:</label>
+
+                <select name="userState" id="">                  <option value="Acre">Acre</option>
+                    <option value="alagoas">Alagoas </option>
+                    <option value="amapa">Amapá</option>
+                    <option value="amazonas">Amazonas</option>
+                    <option value="bahia">Bahia</option>
+                    <option value="ceara">Ceará</option>
+                    <option value="distritoFederal">Distrito Federal</option>
+                    <option value="espirito santo">Espírito Santo</option>
+                    <option value="goias">Goiás</option>
+                    <option value="maranhao">Maranhão</option>
+                    <option value="matoGrossoDoSul">Mato Grosso do sul</option>
+                    <option value="matoGrosso">Mato Grosso</option>
+                    <option value="minasGerais">Minas Gerais</option>
+                    <option value="para">Pará</option>
+                    <option value="paraiba">Paraíba</option>
+                    <option value="parana">Paraná</option>
+                    <option value="pernambuco">Pernambuco</option>
+                    <option value="piaui">Piauí</option>
+                    <option value="rioDeJaneiro">Rio de Janeiro</option>
+                    <option value="rioGrandeDoNorte">Rio Grande do Norte</option>
+                    <option value="rioGrandeDoSul">Rio Grande do Sul</option>
+                    <option value="rondonia">Rondônia</option>
+                    <option value="roraima">Roraima</option>
+                    <option value="santaCatarina">Santa Catarina</option>
+                    <option value="saoPaulo">São Paulo</option>
+                    <option value="sergipe">Sergipe</option>
+                    <option value="tocantins">Tocantins</option>
+                </select>
+
+                <label for="userCity">Cidade:</label>
+                <input type="text" id="userCity" name="userCity" autocomplete="address-level2"
+                    placeholder="Ex.: Fortaleza" />
+
             </fieldset>
+
+
+
+            <button type="submit">Send</button>
+
         </form>
     </section>
 </body>
