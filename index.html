@@ -54,7 +54,7 @@
                 <input id="masc" type="radio" name="userGender" value="Masculino">
                 <label for="masc">Masculino</label>
 
-                <input id="notInformed" type="radio" name="userGender" value="notInformed>
+                <input id="notInformed" type="radio" name="userGender" value="Prefiro não informar">
                 <label for=" notInformed">Prefiro não informar</label>
                 <br>
                 <br>
@@ -136,9 +136,29 @@
 
                 <label for="favoriteColor">Cor favorita:</label>
                 <input type="color" name="userFavoriteColor" id="favoriteColor">
-
+                <br>
             </fieldset>
 
+            <fieldset>
+                <legend>Opinião</legend>
+                <p>O que você acha da qualidade do nosso serviço?</p>
+
+                <input type="radio" name="userServiceOpinion" id="otimo" value="otima">
+                <label for="otimo">Ótima</label>
+
+                <input type="radio" name="userServiceOpinion" id="bom" value="boa">
+                <label for="bom">Boa</label>
+
+                <input type="radio" name="userServiceOpinion" id="regular" value="regular">
+                <label for="regular">Regular</label>
+
+                <input type="radio" name="userServiceOpinion" id="ruim" value="ruim">
+                <label for="ruim">Ruim</label>
+                <br>
+
+                <label for="coment">Escreva sua opinião:</label>
+                <textarea name="userComent" id="coment" placeholder="Digite aqui..."></textarea>
+            </fieldset>
 
             <button type="submit">Send</button>
         </form>
