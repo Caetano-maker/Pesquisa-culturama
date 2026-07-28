@@ -44,11 +44,13 @@
                     <br>
                     <label for="userPhoneNumber">Telefone</label>
                     <input id="userPhoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}"
-                        placeholder="DDD + número">
+                        placeholder="DDD + número sem espaço" aria-describedby="phoneHelp">
+                    <small id="phoneHelp">Preencha com 11 dígitos no formato DDD + números sem espaços</small>
                     <br>
                     <br>
                     <label for="userImage">Upload de foto</label>
-                    <input id="userImage" type="file" name="userImage">
+                    <input id="userImage" type="file" name="userImage" aria-describedby="imgHelp">
+                    <small id="imgHelp">Envie uma foto no formato PNG ou JPEG</small>
 
                 </fieldset>
 
@@ -56,6 +58,7 @@
                     <legend>Perfil</legend>
 
                     <p>Gênero</p>
+                    <br>
                     <input id="fem" type="radio" name="userGender" value="Feminino">
                     <label for="fem">Feminino</label>
                     <input id="masc" type="radio" name="userGender" value="Masculino">
@@ -66,6 +69,7 @@
                     <br>
 
                     <label for="maritalStatus">Estado civil: </label>
+                    <br>
                     <select name="maritalStatus" id="">
                         <option value="Casado">Casado</option>
                         <option value="Solteiro">Solteiro</option>
@@ -110,11 +114,12 @@
                     <label for="userCity">Cidade:</label>
                     <input type="text" id="userCity" name="userCity" autocomplete="address-level2"
                         placeholder="Ex.: Fortaleza" />
-                        
+
                 </fieldset>
 
                 <fieldset>
                     <legend>Hábitos</legend>
+                    <br>
                     <p>Redes sociais: </p>
                     <input id="insta" type="checkbox" name="social" value="instagram">
                     <label for="insta">Instagram</label>
@@ -148,7 +153,7 @@
                 <fieldset>
                     <legend>Opinião</legend>
                     <p>O que você acha da qualidade do nosso serviço?</p>
-
+                    <br>
                     <input type="radio" name="userServiceOpinion" id="otimo" value="otima">
                     <label for="otimo">Ótima</label>
 
@@ -175,8 +180,8 @@
                     <label for="userLgpdTerm">Desejo receber o resultado por email</label><br>
                 </fieldset>
 
-                <button type="submit">Send</button>
-                <button type="reset">Clear</button>
+                <button type="submit" aria-labelledby="Enviar dados do formulário">Send</button>
+                <button type="reset" aria-labelledby="Limpr dados do formulário">Clear</button>
             </form>
         </section>
     </main>
